@@ -1,1 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>shubh_gangwar.ipynb</title>
+<meta name="description" content="Shubh Gangwar — Aspiring Machine Learning Engineer. Portfolio rendered as a running notebook.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;1,500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor-caret" id="cursorCaret"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<div class="bg-dots" aria-hidden="true"></div>
+<div class="bg-scanline" aria-hidden="true"></div>
+
+<!-- TOPBAR (notebook toolbar) -->
+<header class="topbar" id="topbar">
+  <div class="topbar-inner">
+    <div class="topbar-file">
+      <span class="kernel-dot" aria-hidden="true"></span>
+      <span class="file-icon">◆</span>
+      <span class="filename">shubh_gangwar.ipynb</span>
+      <span class="topbar-sep">—</span>
+      <span>Python 3 (ipykernel)</span>
+    </div>
+    <nav class="topbar-nav">
+      <a href="#about" data-nav>about</a>
+      <a href="#skills" data-nav>skills</a>
+      <a href="#work" data-nav>projects</a>
+      <a href="#education" data-nav>education</a>
+      <a href="#contact" data-nav>contact</a>
+    </nav>
+    <a href="#contact" class="topbar-cta magnetic">run() → say hi</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" data-nav>about</a>
+  <a href="#skills" data-nav>skills</a>
+  <a href="#work" data-nav>projects</a>
+  <a href="#education" data-nav>education</a>
+  <a href="#contact" data-nav>contact</a>
+</div>
+
+<main id="top">
+
+  <!-- CELL 1 — HERO (code cell) -->
+  <section class="cell type-code reveal" id="hero" data-cell="1">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">1</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <div class="cell-code">
+<span class="tok-fn">shubh</span> <span class="tok-punct">=</span> <span class="tok-fn">Engineer</span><span class="tok-punct">(</span>
+&nbsp;&nbsp;<span class="tok-key">name</span><span class="tok-punct">=</span><span class="tok-str">"Shubh Gangwar"</span><span class="tok-punct">,</span>
+&nbsp;&nbsp;<span class="tok-key">focus</span><span class="tok-punct">=</span><span class="tok-str">"Machine Learning"</span><span class="tok-punct">,</span>
+&nbsp;&nbsp;<span class="tok-key">stack</span><span class="tok-punct">=</span><span class="tok-punct">[</span><span class="tok-str">"Python"</span><span class="tok-punct">,</span> <span class="tok-str">"C"</span><span class="tok-punct">,</span> <span class="tok-str">"SQL"</span><span class="tok-punct">]</span><span class="tok-punct">,</span>
+&nbsp;&nbsp;<span class="tok-key">status</span><span class="tok-punct">=</span><span class="tok-str">"open_to_internships"</span><span class="tok-punct">,</span>
+<span class="tok-punct">)</span>
+<span class="tok-fn">shubh</span><span class="tok-punct">.</span><span class="tok-fn">run</span><span class="tok-punct">()</span><span class="hero-run-caret"></span>
+      </div>
+      <div class="cell-out">
+        <span class="out-tag">Out&nbsp;[<span class="n">1</span>]:</span>
+        <div class="hero-out-grid">
+          <div class="hero-out-text">
+            <p class="hero-greeting">Hey, I'm Shubh <span class="wave">👋</span></p>
+            <h1 class="hero-headline">I build things<br>that <span class="accent">learn.</span></h1>
+            <p class="hero-role">Aspiring ML Engineer <span class="sep">•</span> AI/ML Student <span class="sep">•</span> Problem Solver</p>
+            <p class="hero-desc">First-year B.Tech student in AI &amp; Machine Learning at Sharda University — currently training on Python, statistics, and small datasets, one experiment at a time.</p>
+            <div class="hero-actions">
+              <a href="#work" class="btn btn-run magnetic">explore_projects() <span class="arrow">→</span></a>
+              <a href="resume.pdf" download class="btn btn-outline magnetic">download(resume.pdf) <span class="arrow">↓</span></a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/shubhgangwar20-art" target="_blank" rel="noopener" aria-label="GitHub" class="social-icon magnetic">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M12 .5C5.73.5.98 5.24.98 11.52c0 4.84 3.14 8.94 7.49 10.39.55.1.75-.24.75-.53 0-.26-.01-.96-.02-1.88-3.05.66-3.7-1.47-3.7-1.47-.5-1.27-1.22-1.61-1.22-1.61-1-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.68 2.57 1.19 3.2.91.1-.71.38-1.19.7-1.46-2.43-.28-4.99-1.22-4.99-5.42 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.4.11-2.92 0 0 .92-.3 3.02 1.12a10.4 10.4 0 0 1 5.5 0c2.1-1.42 3.02-1.12 3.02-1.12.6 1.52.22 2.64.11 2.92.7.77 1.13 1.75 1.13 2.95 0 4.21-2.57 5.14-5.01 5.41.39.34.74 1.02.74 2.06 0 1.49-.01 2.68-.01 3.05 0 .29.2.64.76.53 4.34-1.45 7.48-5.55 7.48-10.39C23.02 5.24 18.27.5 12 .5Z"/></svg>
+              </a>
+              <a href="https://linkedin.com/in/shubh-gangwar" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-icon magnetic">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5ZM.24 8.25h4.5V23H.24V8.25ZM8.4 8.25h4.32v2.01h.06c.6-1.13 2.07-2.32 4.26-2.32 4.55 0 5.4 3 5.4 6.9V23h-4.5v-6.62c0-1.58-.03-3.6-2.2-3.6-2.2 0-2.54 1.72-2.54 3.5V23H8.4V8.25Z"/></svg>
+              </a>
+              <a href="mailto:shubhgangwar20@gmail.com" aria-label="Email" class="social-icon magnetic">
+                <svg viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M2 5.5A2.5 2.5 0 0 1 4.5 3h15A2.5 2.5 0 0 1 22 5.5v13a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 18.5v-13Zm2.2.5 7.8 6.11L19.8 6H4.2ZM20 8.06l-7.4 5.8a1 1 0 0 1-1.23 0L4 8.06V18.5c0 .28.22.5.5.5h15a.5.5 0 0 0 .5-.5V8.06Z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="hero-out-figure">
+            <div class="figure-card">
+              <svg class="figure-chart" id="lossChart" viewBox="0 0 320 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- axes -->
+                <line x1="30" y1="10" x2="30" y2="170" stroke="#3b3f4a" stroke-width="1"/>
+                <line x1="30" y1="170" x2="310" y2="170" stroke="#3b3f4a" stroke-width="1"/>
+                <path id="lossPath" d="" fill="none" stroke="#d19a66" stroke-width="2"/>
+                <path id="accPath" d="" fill="none" stroke="#5b9fe3" stroke-width="2"/>
+              </svg>
+              <div class="figure-caption">
+                <span>Fig. 1 — training run</span>
+                <span><span class="metric-loss" id="lossVal">loss: 0.00</span> · <span class="metric-acc" id="accVal">acc: 0%</span></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL 2 — ABOUT (markdown cell) -->
+  <section class="cell type-md reveal" id="about" data-cell="2">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">2</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <span class="md-eyebrow"># about</span>
+      <h2 class="md-title">A little <em>about me.</em></h2>
+      <div class="md-body">
+        <p>I'm a first-year B.Tech student specializing in Artificial Intelligence and Machine Learning at Sharda University, Greater Noida. I've got a solid foundation in Python, data structures, and ML fundamentals — and a genuine interest in building systems that reason about data rather than just process it.</p>
+        <p>I'm currently looking for AI/ML internship opportunities where I can get hands-on experience, while I keep strengthening the fundamentals through self-study and consistent practice.</p>
+        <div class="stats-row">
+          <div class="stat-chip"><span class="stat-key">projects</span><span class="stat-val" data-count="3">0</span></div>
+          <div class="stat-chip"><span class="stat-key">skills</span><span class="stat-val" data-count="16">0</span></div>
+          <div class="stat-chip"><span class="stat-key">certificates</span><span class="stat-val" data-count="3">0</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL 3 — SKILLS (code cell) -->
+  <section class="cell type-code reveal" id="skills" data-cell="3">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">3</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <div class="cell-code">
+<span class="tok-fn">skills</span> <span class="tok-punct">=</span> <span class="tok-punct">{</span>
+&nbsp;&nbsp;<span class="tok-str">"languages"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"Python"</span><span class="tok-punct">,</span> <span class="tok-str">"C"</span><span class="tok-punct">,</span> <span class="tok-str">"SQL"</span><span class="tok-punct">,</span> <span class="tok-str">"HTML"</span><span class="tok-punct">],</span>
+&nbsp;&nbsp;<span class="tok-str">"libraries"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"NumPy"</span><span class="tok-punct">,</span> <span class="tok-str">"Pandas"</span><span class="tok-punct">,</span> <span class="tok-str">"Matplotlib"</span><span class="tok-punct">,</span> <span class="tok-str">"Scikit-Learn"</span><span class="tok-punct">],</span>
+&nbsp;&nbsp;<span class="tok-str">"tools"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"Git"</span><span class="tok-punct">,</span> <span class="tok-str">"GitHub"</span><span class="tok-punct">,</span> <span class="tok-str">"VS Code"</span><span class="tok-punct">,</span> <span class="tok-str">"Jupyter Notebook"</span><span class="tok-punct">],</span>
+&nbsp;&nbsp;<span class="tok-str">"core"</span><span class="tok-punct">:</span> <span class="tok-punct">[</span><span class="tok-str">"DSA"</span><span class="tok-punct">,</span> <span class="tok-str">"OOP"</span><span class="tok-punct">,</span> <span class="tok-str">"Linear Algebra"</span><span class="tok-punct">,</span> <span class="tok-str">"Probability &amp; Stats"</span><span class="tok-punct">],</span>
+<span class="tok-punct">}</span>
+      </div>
+      <div class="cell-out">
+        <span class="out-tag">Out&nbsp;[<span class="n">3</span>]:</span>
+
+        <div class="skill-block">
+          <span class="skill-key">languages</span>
+          <div class="pill-row">
+            <span class="pill">Python</span><span class="pill">C</span><span class="pill">SQL</span><span class="pill">HTML</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="skill-key">libraries</span>
+          <div class="pill-row">
+            <span class="pill">NumPy</span><span class="pill">Pandas</span><span class="pill">Matplotlib</span><span class="pill">Scikit-Learn</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="skill-key">tools</span>
+          <div class="pill-row">
+            <span class="pill">Git</span><span class="pill">GitHub</span><span class="pill">VS Code</span><span class="pill">Jupyter Notebook</span>
+          </div>
+        </div>
+        <div class="skill-block">
+          <span class="skill-key">core</span>
+          <div class="pill-row">
+            <span class="pill">Data Structures &amp; Algorithms</span><span class="pill">OOP</span><span class="pill">Linear Algebra</span><span class="pill">Probability &amp; Statistics</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL 4 — PROJECTS (code cell) -->
+  <section class="cell type-code reveal" id="work" data-cell="4">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">4</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <div class="cell-code">
+<span class="tok-key">for</span> <span class="tok-fn">project</span> <span class="tok-key">in</span> <span class="tok-fn">portfolio</span><span class="tok-punct">:</span>
+&nbsp;&nbsp;<span class="tok-fn">project</span><span class="tok-punct">.</span><span class="tok-fn">run</span><span class="tok-punct">()</span>
+      </div>
+      <div class="cell-out">
+        <span class="out-tag">Out&nbsp;[<span class="n">4</span>]:</span>
+
+        <div class="project-list">
+
+          <!-- Project 1: House Price Prediction — regression scatter -->
+          <article class="project-card">
+            <div class="project-plot">
+              <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+                <line x1="20" y1="10" x2="20" y2="180" stroke="#3b3f4a" stroke-width="1"/>
+                <line x1="20" y1="180" x2="230" y2="180" stroke="#3b3f4a" stroke-width="1"/>
+                <line x1="25" y1="170" x2="215" y2="25" stroke="#5b9fe3" stroke-width="1.5" stroke-dasharray="4 3" opacity="0.6"/>
+                <circle cx="45" cy="150" r="4" fill="#d19a66"/>
+                <circle cx="70" cy="140" r="4" fill="#d19a66"/>
+                <circle cx="90" cy="120" r="4" fill="#d19a66"/>
+                <circle cx="110" cy="115" r="4" fill="#d19a66"/>
+                <circle cx="125" cy="95" r="4" fill="#d19a66"/>
+                <circle cx="145" cy="90" r="4" fill="#d19a66"/>
+                <circle cx="160" cy="70" r="4" fill="#d19a66"/>
+                <circle cx="180" cy="60" r="4" fill="#d19a66"/>
+                <circle cx="195" cy="45" r="4" fill="#d19a66"/>
+                <circle cx="210" cy="35" r="4" fill="#d19a66"/>
+                <text x="20" y="196" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">sq. footage →</text>
+                <text x="4" y="14" font-family="IBM Plex Mono" font-size="9" fill="#6b7280" transform="rotate(-90 4 14)">price →</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <span class="project-fig">Fig. 4.<span class="n">1</span> — regression fit</span>
+              <h3 class="project-name">House Price Prediction</h3>
+              <p class="project-desc">A regression model that predicts housing prices from structured data — built through data preprocessing, feature engineering, and Linear Regression to improve prediction accuracy.</p>
+              <div class="project-stack"><span>Python</span><span>Scikit-Learn</span></div>
+              <div class="project-links">
+                <a href="#" class="project-link magnetic">source</a>
+                <a href="#" class="project-link project-link-primary magnetic">view notebook <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Movie Recommendation System — similarity bars -->
+          <article class="project-card">
+            <div class="project-plot">
+              <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+                <line x1="70" y1="10" x2="70" y2="180" stroke="#3b3f4a" stroke-width="1"/>
+                <rect x="75" y="24" width="120" height="16" fill="#8bc98a"/>
+                <rect x="75" y="52" width="98" height="16" fill="#8bc98a" opacity="0.85"/>
+                <rect x="75" y="80" width="86" height="16" fill="#8bc98a" opacity="0.7"/>
+                <rect x="75" y="108" width="70" height="16" fill="#8bc98a" opacity="0.55"/>
+                <rect x="75" y="136" width="52" height="16" fill="#8bc98a" opacity="0.4"/>
+                <text x="10" y="36" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">#1</text>
+                <text x="10" y="64" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">#2</text>
+                <text x="10" y="92" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">#3</text>
+                <text x="10" y="120" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">#4</text>
+                <text x="10" y="148" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">#5</text>
+                <text x="75" y="196" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">cosine similarity →</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <span class="project-fig">Fig. 4.<span class="n">2</span> — top-5 similarity</span>
+              <h3 class="project-name">Movie Recommendation System</h3>
+              <p class="project-desc">A content-based recommendation system using cosine similarity to suggest movies based on user preferences and feature extraction.</p>
+              <div class="project-stack"><span>Python</span><span>Pandas</span></div>
+              <div class="project-links">
+                <a href="#" class="project-link magnetic">source</a>
+                <a href="#" class="project-link project-link-primary magnetic">view notebook <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Iris Flower Classification — confusion matrix -->
+          <article class="project-card">
+            <div class="project-plot">
+              <svg viewBox="0 0 240 200" xmlns="http://www.w3.org/2000/svg">
+                <!-- 3x3 confusion matrix -->
+                <g font-family="IBM Plex Mono" font-size="9" fill="#d7dae0">
+                  <rect x="70" y="20" width="50" height="46" fill="#8bc98a"/>
+                  <rect x="120" y="20" width="50" height="46" fill="#2c313c"/>
+                  <rect x="170" y="20" width="50" height="46" fill="#2c313c"/>
+                  <rect x="70" y="66" width="50" height="46" fill="#2c313c"/>
+                  <rect x="120" y="66" width="50" height="46" fill="#8bc98a" opacity="0.9"/>
+                  <rect x="170" y="66" width="50" height="46" fill="#3b3f4a"/>
+                  <rect x="70" y="112" width="50" height="46" fill="#3b3f4a"/>
+                  <rect x="120" y="112" width="50" height="46" fill="#3b3f4a"/>
+                  <rect x="170" y="112" width="50" height="46" fill="#8bc98a" opacity="0.8"/>
+                  <text x="90" y="47" text-anchor="middle">16</text>
+                  <text x="140" y="47" text-anchor="middle" fill="#6b7280">0</text>
+                  <text x="190" y="47" text-anchor="middle" fill="#6b7280">0</text>
+                  <text x="90" y="93" text-anchor="middle" fill="#6b7280">0</text>
+                  <text x="140" y="93" text-anchor="middle">15</text>
+                  <text x="190" y="93" text-anchor="middle" fill="#6b7280">1</text>
+                  <text x="90" y="139" text-anchor="middle" fill="#6b7280">0</text>
+                  <text x="140" y="139" text-anchor="middle" fill="#6b7280">0</text>
+                  <text x="190" y="139" text-anchor="middle">14</text>
+                  <text x="20" y="47" fill="#6b7280">setosa</text>
+                  <text x="4" y="93" fill="#6b7280">versi.</text>
+                  <text x="10" y="139" fill="#6b7280">virg.</text>
+                </g>
+                <text x="70" y="178" font-family="IBM Plex Mono" font-size="9" fill="#6b7280">predicted label →</text>
+              </svg>
+            </div>
+            <div class="project-info">
+              <span class="project-fig">Fig. 4.<span class="n">3</span> — confusion matrix</span>
+              <h3 class="project-name">Iris Flower Classification</h3>
+              <p class="project-desc">A classic classification task tackled with Logistic Regression and Decision Trees, backed by exploratory data analysis — high accuracy on the benchmark Iris dataset.</p>
+              <div class="project-stack"><span>Python</span><span>Scikit-Learn</span></div>
+              <div class="project-links">
+                <a href="#" class="project-link magnetic">source</a>
+                <a href="#" class="project-link project-link-primary magnetic">view notebook <span class="arrow">→</span></a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL 5 — EDUCATION (markdown cell) -->
+  <section class="cell type-md reveal" id="education" data-cell="5">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">5</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <span class="md-eyebrow"># education — changelog</span>
+      <h2 class="md-title">Training data.</h2>
+      <div class="changelog">
+        <div class="changelog-item">
+          <span class="changelog-version">v2025.08</span>
+          <div>
+            <h3 class="changelog-title">B.Tech, CSE (AI &amp; ML) <span class="tag-progress">in progress</span></h3>
+            <p class="changelog-place">Sharda University, Greater Noida — through May 2029</p>
+          </div>
+        </div>
+        <div class="changelog-item">
+          <span class="changelog-version">v2023</span>
+          <div>
+            <h3 class="changelog-title">Class XII — 75.6%</h3>
+            <p class="changelog-place">St Peter's School</p>
+          </div>
+        </div>
+        <div class="changelog-item">
+          <span class="changelog-version">v2021</span>
+          <div>
+            <h3 class="changelog-title">Class X — 85.6%</h3>
+            <p class="changelog-place">St Peter's School</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CELL 6 — CERTIFICATIONS (code cell) -->
+  <section class="cell type-code reveal" id="achievements" data-cell="6">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">6</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <div class="cell-code">
+<span class="tok-fn">certifications</span> <span class="tok-punct">=</span> <span class="tok-punct">[</span>
+&nbsp;&nbsp;<span class="tok-str">"Python Programming Fundamentals"</span><span class="tok-punct">,</span>
+&nbsp;&nbsp;<span class="tok-str">"Introduction to Artificial Intelligence"</span><span class="tok-punct">,</span>
+&nbsp;&nbsp;<span class="tok-str">"Machine Learning Fundamentals"</span><span class="tok-punct">,</span>
+<span class="tok-punct">]</span>
+<span class="tok-key">assert</span> <span class="tok-fn">all</span><span class="tok-punct">(</span><span class="tok-fn">passed</span><span class="tok-punct">(</span>c<span class="tok-punct">)</span> <span class="tok-key">for</span> c <span class="tok-key">in</span> <span class="tok-fn">certifications</span><span class="tok-punct">)</span>
+      </div>
+      <div class="cell-out">
+        <span class="out-tag">Out&nbsp;[<span class="n">6</span>]:</span>
+        <div class="cert-list">
+          <div class="cert-item"><span class="cert-check">✓</span> Python Programming Fundamentals</div>
+          <div class="cert-item"><span class="cert-check">✓</span> Introduction to Artificial Intelligence</div>
+          <div class="cert-item"><span class="cert-check">✓</span> Machine Learning Fundamentals</div>
+        </div>
+        <div class="assert-line">assert passed — <span class="result">True</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME CTA -->
+  <section class="cell type-md reveal resume-cell" data-cell="r">
+    <div class="cell-gutter"></div>
+    <div class="cell-body">
+      <h2 class="resume-title">Want the full story?</h2>
+      <p class="resume-sub">Check out my resume and see what I've been building.</p>
+      <a href="resume.pdf" download class="btn btn-run magnetic">download(resume.pdf) <span class="arrow">↓</span></a>
+      <span class="resume-cmd"><span class="tok-fn">$</span> curl -O resume.pdf</span>
+    </div>
+  </section>
+
+  <!-- CELL 8 — CONTACT (code cell, function call) -->
+  <section class="cell type-code reveal" id="contact" data-cell="8">
+    <div class="cell-gutter">
+      <span class="exec-label" data-exec>In&nbsp;[<span class="n">8</span>]:</span>
+    </div>
+    <div class="cell-body">
+      <div class="cell-code">
+        <span class="md-eyebrow" style="margin:0 0 14px;">let's build something cool</span>
+        <div class="form-line"><span class="tok-fn">send_message</span><span class="tok-punct">(</span></div>
+        <form id="contactForm" class="contact-form">
+          <div class="form-field-row">
+            <label for="name">name=</label>
+            <input type="text" id="name" name="name" required placeholder='"your name"'>
+          </div>
+          <div class="form-field-row">
+            <label for="email">email=</label>
+            <input type="email" id="email" name="email" required placeholder='"you@example.com"'>
+          </div>
+          <div class="form-field-row">
+            <label for="message">message=</label>
+            <textarea id="message" name="message" rows="3" required placeholder='"say hello, or pitch an idea..."'></textarea>
+          </div>
+          <div class="form-close-paren">)</div>
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-run magnetic">▶ run <span class="arrow">→</span></button>
+            <p class="form-note" id="formNote" aria-live="polite"></p>
+          </div>
+        </form>
+
+        <div class="contact-direct">
+          <a href="https://github.com/shubhgangwar20-art" target="_blank" rel="noopener" class="contact-item magnetic">
+            <span>github.com/shubhgangwar20-art</span><span class="arrow">↗</span>
+          </a>
+          <a href="https://linkedin.com/in/shubh-gangwar" target="_blank" rel="noopener" class="contact-item magnetic">
+            <span>linkedin.com/in/shubh-gangwar</span><span class="arrow">↗</span>
+          </a>
+          <a href="mailto:shubhgangwar20@gmail.com" class="contact-item magnetic">
+            <span>shubhgangwar20@gmail.com</span><span class="arrow">↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-status">
+      <span><span class="live-dot">●</span> Python 3 (ipykernel)</span>
+      <span>cells executed: <span id="cellCount">0</span></span>
+    </div>
+    <a href="#top" class="footer-top magnetic">restart &amp; scroll to top ↑</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
 
